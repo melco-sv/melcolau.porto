@@ -53,6 +53,29 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "detektif-sql",
+    kicker: {
+      en: "Personal project",
+      id: "Proyek pribadi",
+    },
+    title: "Detektif SQL",
+    problem: {
+      en: "Most SQL practice feels like homework: the same employee and product tables, with no reason to care about the answer. Learners memorize syntax but rarely practice the real skill of asking the data the right questions, especially in Indonesian.",
+      id: "Kebanyakan latihan SQL terasa seperti PR: tabel karyawan dan produk yang itu-itu saja, tanpa alasan untuk peduli pada jawabannya. Pelajar menghafal sintaks tetapi jarang melatih kemampuan sebenarnya, yaitu mengajukan pertanyaan yang tepat kepada data, apalagi dalam bahasa Indonesia.",
+    },
+    solution: {
+      en: "A browser-based detective game where every clue is found by writing real SQL. Players solve 12 cases set in a fictional coastal city through 110 query challenges, from basic SELECT to JOINs, window functions, recursive CTEs, and set operations, then name the suspect in a police report, where a wrong accusation costs them. SQLite runs in the browser through WebAssembly inside a Web Worker, so there is no backend and the page stays responsive during heavy queries. Each case's dataset comes from a seeded TypeScript generator that produces thousands of realistic rows (residents, SIM cards, devices, bank transfers, layered company ownership), with clues planted among decoys, and asserts that every puzzle can be solved. Answers are graded by comparing query results against a reference solution rather than the query text, so any correct approach passes, and common mistakes get targeted feedback. Every case ships with automated pass/fail tests that run in the build pipeline. Progress, drafts, and notes are saved locally in IndexedDB, and the site deploys as a static export to Cloudflare Pages. Free, no ads, no sign-up.",
+      id: "Game detektif di browser tempat setiap petunjuk ditemukan dengan menulis SQL sungguhan. Pemain menyelesaikan 12 kasus di sebuah kota pesisir fiktif lewat 110 tantangan query, dari SELECT dasar hingga JOIN, window function, recursive CTE, dan operasi himpunan, lalu menyebut tersangka dalam laporan polisi, di mana tuduhan yang salah ada harganya. SQLite berjalan di browser lewat WebAssembly di dalam Web Worker, jadi tanpa backend dan halaman tetap responsif saat query berat. Dataset tiap kasus berasal dari generator TypeScript berbasis seed yang menghasilkan ribuan baris realistis (penduduk, kartu SIM, perangkat, transfer bank, kepemilikan perusahaan berlapis), dengan petunjuk disisipkan di antara umpan, dan memastikan setiap teka-teki bisa diselesaikan. Jawaban dinilai dengan membandingkan hasil query terhadap solusi acuan, bukan teks query-nya, sehingga pendekatan benar apa pun lolos, dan kesalahan umum mendapat umpan balik yang terarah. Setiap kasus dilengkapi tes otomatis lulus/gagal yang berjalan di pipeline build. Progres, draf, dan catatan disimpan lokal di IndexedDB, dan situs di-deploy sebagai static export ke Cloudflare Pages. Gratis, tanpa iklan, tanpa daftar akun.",
+    },
+    stack: "Next.js, React, TypeScript, SQLite WASM, Web Workers, IndexedDB, Tailwind CSS, Cloudflare Pages",
+    images: [
+      { src: "/images/projects/detektif-1.png", alt: "Detektif SQL landing page with the title, a Lanjutkan Bab 1 button, and a case board showing a sample SQL query and its result rows" },
+      { src: "/images/projects/detektif-2.png", alt: "Detektif SQL case board listing chapters by difficulty, with the first case open and the rest locked" },
+      { src: "/images/projects/detektif-3.png", alt: "Detektif SQL case screen with the mission list, a SQL editor with a query on the report table, and the database schema panel" },
+    ],
+    href: "https://game-detective.pages.dev",
+  },
+  {
     id: "firstrun",
     kicker: {
       en: "Participant · Vultr Hackathon",
