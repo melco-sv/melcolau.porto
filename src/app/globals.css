@@ -15,10 +15,6 @@
   --font-mono: var(--font-plex-mono), ui-monospace, monospace;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   background: var(--color-paper);
   color: var(--color-ink);
@@ -35,6 +31,11 @@ body {
 /* Anchored sections sit below the fixed 64px header. */
 section[id] {
   scroll-margin-top: 4rem;
+}
+
+/* Sections focused by an in-page link don't need a ring around them. */
+[id][tabindex="-1"]:focus {
+  outline: none;
 }
 
 /* Animated underline for inline links. */
@@ -69,9 +70,6 @@ section[id] {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
   .project-image img,
   .link-underline::after {
     transition: none;

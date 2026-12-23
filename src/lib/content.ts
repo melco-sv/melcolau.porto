@@ -262,43 +262,41 @@ export const about = {
 export const capabilities: { title: Localized; items: string }[] = [
   {
     title: { en: "Web development", id: "Pengembangan web" },
-    items: "Laravel / PHP / Vue.js / Inertia.js / REST APIs",
+    items: "Laravel / PHP / Vue.js / Inertia.js / Next.js / React / TypeScript / Tailwind CSS / REST APIs",
   },
   {
     title: { en: "Data & analytics", id: "Data & analitik" },
-    items: "SQL / Python / Tableau / Excel / MySQL",
+    items: "SQL / Python / Tableau / Excel / MySQL / SQLite / DuckDB",
   },
   {
     title: { en: "Workflow", id: "Alur kerja" },
-    items: "Git / DBeaver / Google Colab / Tailwind CSS",
+    items: "Git / GitHub Actions / Cloudflare Pages / DBeaver / Google Colab",
   },
 ];
 
 /* --- Experience / education ----------------------------------------- */
+/* Newest first. */
 export const experience: { year: string; title: Localized; org: Localized }[] = [
   {
-    year: "2024",
-    title: {
-      en: "Data Analytics for Business",
-      id: "Data Analytics for Business",
-    },
+    year: "2026",
+    title: { en: "Participant — Vultr Hackathon", id: "Peserta — Vultr Hackathon" },
+    org: { en: "Project: FirstRun", id: "Proyek: FirstRun" },
+  },
+  {
+    year: "2026",
+    title: { en: "Team Leader — Sectors Hackathon", id: "Ketua Tim — Sectors Hackathon" },
     org: {
-      en: "Bitlabs Academy · Score 93.11",
-      id: "Bitlabs Academy · Nilai 93,11",
+      en: "AI Agents & Assistants track · PANTAU",
+      id: "Track AI Agents & Assistants · PANTAU",
     },
   },
   {
-    year: "2024",
-    title: { en: "2nd Place — Final Pitch", id: "Juara 2 — Pitch Final" },
+    year: "2026",
+    title: { en: "Associate Data Analyst", id: "Analis Data Madya" },
     org: {
-      en: "DOKU × Bitlabs Partner Program",
-      id: "Program Mitra DOKU × Bitlabs",
+      en: "BNSP national certification",
+      id: "Sertifikasi nasional BNSP",
     },
-  },
-  {
-    year: "2025",
-    title: { en: "Web Developer Intern", id: "Magang Web Developer" },
-    org: { en: "PT Sucofindo (Persero)", id: "PT Sucofindo (Persero)" },
   },
   {
     year: "2026",
@@ -312,11 +310,27 @@ export const experience: { year: string; title: Localized; org: Localized }[] = 
     },
   },
   {
-    year: "2026",
-    title: { en: "Associate Data Analyst", id: "Analis Data Madya" },
+    year: "2025",
+    title: { en: "Web Developer Intern", id: "Magang Web Developer" },
+    org: { en: "PT Sucofindo (Persero)", id: "PT Sucofindo (Persero)" },
+  },
+  {
+    year: "2024",
+    title: { en: "2nd Place — Final Pitch", id: "Juara 2 — Pitch Final" },
     org: {
-      en: "BNSP national certification",
-      id: "Sertifikasi nasional BNSP",
+      en: "DOKU × Bitlabs Partner Program",
+      id: "Program Mitra DOKU × Bitlabs",
+    },
+  },
+  {
+    year: "2024",
+    title: {
+      en: "Data Analytics for Business",
+      id: "Data Analytics for Business",
+    },
+    org: {
+      en: "Bitlabs Academy · Score 93.11",
+      id: "Bitlabs Academy · Nilai 93,11",
     },
   },
 ];
@@ -351,7 +365,7 @@ export const ui: Record<Lang, Dictionary> = {
     menu: "Menu",
     close: "Close",
     scroll: "Scroll to work",
-    work_kicker: "Selected work / 07",
+    work_kicker: "Selected work",
     work_title: "Systems built for real use.",
     problem: "The problem",
     solution: "What I built",
@@ -373,7 +387,7 @@ export const ui: Record<Lang, Dictionary> = {
     menu: "Menu",
     close: "Tutup",
     scroll: "Gulir ke karya",
-    work_kicker: "Karya pilihan / 07",
+    work_kicker: "Karya pilihan",
     work_title: "Sistem yang dibangun untuk dipakai.",
     problem: "Masalahnya",
     solution: "Yang saya bangun",
